@@ -58,4 +58,4 @@ Folder `dashboard_data/` sudah disertakan, jadi dashboard bisa langsung dijalank
 
 ## Tangkapan Layar Dashboard
 
-<!-- Tambahkan screenshot dashboard di sini, misalnya: ![Dashboard](images/dashboard.png) -->
+![Dashboard](images/dashboard.png)
