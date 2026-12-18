@@ -2,8 +2,8 @@
 
 Analisis data end-to-end (data wrangling, EDA, visualisasi, dan segmentasi pelanggan RFM + K-Means) pada **E-Commerce Public Dataset (Olist)**, lengkap dengan dashboard interaktif Streamlit. Dibuat untuk Machine Learning Assignment *From Data to Insight: Exploratory Data Analysis for Decision Making*.
 
-- **Nama:** [Nama Lengkap]
-- **Dashboard (Streamlit):** [isi URL Streamlit di sini]
+- **Nama:** Agna Fadilla
+- **Dashboard (Streamlit):**
 
 ## Dataset
 
