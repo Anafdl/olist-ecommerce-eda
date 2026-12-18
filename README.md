@@ -1,6 +1,6 @@
 # Olist E-Commerce: From Data to Insight
 
-Proyek ini adalah tugas Machine Learning untuk menganalisis data pesanan e-commerce Olist dari awal sampai akhir. Saya membersihkan data, mengeksplorasinya, membuat visualisasi, lalu menampilkan hasilnya di dashboard Streamlit. Saya juga mencoba mengelompokkan pelanggan dengan RFM dan K-Means untuk memperkuat insight yang didapat.
+Proyek ini adalah model Machine Learning untuk menganalisis data pesanan e-commerce Olist dari awal sampai akhir. Saya membersihkan data, mengeksplorasinya, membuat visualisasi, lalu menampilkan hasilnya di dashboard Streamlit. Saya juga mencoba mengelompokkan pelanggan dengan RFM dan K-Means untuk memperkuat insight yang didapat.
 
 - Nama: Agna Fadilla
 - Dashboard: https://olist-ecommerce-eda-gt76bhfjpxlu9atzmkdabe.streamlit.app/
