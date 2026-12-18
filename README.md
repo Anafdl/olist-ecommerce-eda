@@ -42,3 +42,7 @@ Dashboard bisa langsung dijalankan karena data yang sudah dibersihkan tersedia d
 - Rata-rata review pesanan tepat waktu adalah 4,29, sedangkan pesanan terlambat hanya 2,27. Pesanan terlambat cuma 6,8% dari total, tetapi menyumbang sekitar 32% dari semua review bernilai 1 atau 2. Penurunan terbesar terjadi ketika keterlambatan lebih dari 3 hari.
 - Hanya 3% pelanggan yang pernah membeli lebih dari sekali. Kelompok Big Spender (40,5% pelanggan) menyumbang 67,8% pendapatan, jadi program retensi paling cocok menyasar pelanggan baru dan kelompok ini.
 - Semua temuan ini menunjukkan hubungan antar data, bukan sebab-akibat. Pendapatan dihitung dari harga produk tanpa ongkir.
+
+## Tampilan Dashboard
+
+![Dashboard](images/dashboard.png)
